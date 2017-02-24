@@ -1,11 +1,13 @@
 Pojektiplaan
 
 Iteratsioonid
+
 Iga iteratsiooni alla kuuluv punkt koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest.
 
 1. Iteratsioon - rakenduse REISIARVUTI esialgne funktsionaalsus
 
 Millest tuleb alustada?
+
 1.	Turuanalüüs. Põhikonkurentide leidmine ning nende disainilahenduste uurimine.
 2.	Esialgse prototüübi loomine. Peab olema võimalik lisada uus reis, kuhu saab sisestada järgnevad punktid:
 a.	eelarve
@@ -30,8 +32,9 @@ Mida tuleb teha rakenduse uuendamiseks?
 2.	täiendada disaini s.t teha kasutajale mugavamaks
 
 Mida saab teha kasutaja?
-1.	Sisestada oma personaalne reisiplaan(reisiplaneerija) ehk planeerida oma reisi ning kirjutada üles küüpäevade järgi kõik tegevused.
-2.	Saab lisada uut reisi
+
+1.Sisestada oma personaalne reisiplaan(reisiplaneerija) ehk planeerida oma reisi ning kirjutada üles küüpäevade järgi kõik tegevused.
+2.Saab lisada uut reisi
 
 
 3.Iteratsioon - rakendus REISIARVUTI võiks omada

@@ -17,11 +17,11 @@ d.	lisada uus kulu
 5.	Teha esialgne rakenduse disain.
 
 Mida saab teha kasutaja?
-1.	Saab lisada uue reisi.
-2.	Saab lisada lennu- või sõidupiletite hindu (eurodes).
-3.	Saab lisada hotelli/elamiskoha hindu (eurodes).
-4.	Saab lisada uus kulu (eurodes + märksõna).
-5.	Lahutab eelarvest reisi peale läinud raha.
+1. Saab lisada uue reisi.
+2. Saab lisada lennu- või sõidupiletite hindu (eurodes).
+3. Saab lisada hotelli/elamiskoha hindu (eurodes).
+4. Saab lisada uus kulu (eurodes + märksõna).
+5. Lahutab eelarvest reisi peale läinud raha.
 
 2 Iteratsioon - rakenduse REISIARVUTI uuendamine ja uute funktsioonide lisamine
 

@@ -36,9 +36,12 @@ Mida saab teha kasutaja?
 1.Sisestada oma personaalne reisiplaan(reisiplaneerija) ehk planeerida oma reisi ning kirjutada üles küüpäevade järgi kõik tegevused.
 2.Saab lisada uut reisi
 
+UNIT TEST
 
 3.Iteratsioon - rakendus REISIARVUTI võiks omada
 
 1.	reisimiseks vajalike asjade nimekiri (ehk mida tuleb kaasa võtta).
 2.	rakendus saadab kiirteate kasutaja, teatades, et varsti on planeeritud reis (automaatselt).
 3.	sünkroniseerimine reisi- ja lennufirmadega.
+
+

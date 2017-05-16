@@ -1,3 +1,4 @@
+### Mis on TravelEasy ning kellele see mõeldud on?
 TravelEasy on reiside planeerimiseks mõeldud rakendus. See tarkvara on suunatud kõikidele reisivatele inimestele, kes tunnevad puudust mugavast reisiplaneerijast.
 
 ### Rakenduse kirjeldus: 

@@ -7,7 +7,7 @@
 
 ### Raport tehtud tööst:
 
-Anastasia: Iteratsioonide plaanide läbirääkimine. Testide lisamine. Projekti struktureerimine. Diagrammide ja Burndown charti loomine. Demo loomine.
+Anastasia: Iteratsioonide plaanide läbirääkimine. Testide lisamine. Projekti struktureerimine. Diagrammide ja Burndown charti loomine. 
 
 Uljana: Iteratsioonide plaanide läbirääkimine, vahearuanne koostamine. Disaini vigade parandamine. Ülevaate tootest wikisse lisamine. Tootetesti analüüsimine.
 

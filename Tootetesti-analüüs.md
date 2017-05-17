@@ -31,5 +31,5 @@ Kommentaarid olid järgmised
 
 ### Kokkuvõte:
 
-Küsimustikku tulemused näitasid, et inimesed reisivad suhteliselt palju ning enne reisi enamus tegeleb ka reisi planeerimisega. Samuti nägime, et ainult üksikutel inimestel on reisi planeerimiseks mõeldud rakendused. Hea meel oli näha, et enamus tunneb reisiplaneerimis rakenduse vastu huvi. Paljud jätsid ka tagasisidet selle kohta, mida nad tahaksid sellises rakenduses näha: huvitavaid kohti, soodsaid kohti ja reisipakettide võrdlusi, võimalike reiside pakkumisi, kalkulaatorit, kalendrit jne.
+Küsimustikku tulemused näitasid, et inimesed reisivad suhteliselt palju ning enne reisi enamus tegeleb ka reisi planeerimisega. Samuti nägime, et ainult üksikutel inimestel on reisi planeerimiseks mõeldud rakendused. Hea meel oli näha, et enamus tunneb reisiplaneerimis rakenduse vastu huvi. Paljud jätsid ka tagasisidet selle kohta, mida nad tahaksid sellises rakenduses näha: huvitavaid kohti, soodsaid kohti ja reisipakettide võrdlusi, võimalike reiside pakkumisi, kalkulaatorit, kalendrit jne. Meie rakenduses oli ka loodud kalkulaator ning kalender.
 Kokkuvõtteks on reisiplaneerimis rakendus vägagi aktuaalne ning vajalik, eriti, kui seal on palju lisasid.

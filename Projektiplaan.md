@@ -44,5 +44,7 @@ UNIT TEST
 1.	reisiplaneerija täiendamine
 2.	struktuuri täiendamine
 3.      demo ettevalmistamine
+4.      vigade parandamine
+
 
 

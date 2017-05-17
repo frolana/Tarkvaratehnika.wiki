@@ -30,7 +30,7 @@ Mida saab teha kasutaja?
 Mida tuleb teha rakenduse uuendamiseks?
 1.	Reisiplaan või reisiplaneerija, mida oleks võimalik kuupäevade järgi lisada (erinevad tegevused, nt nädalaplaan, muuseumide külastamine, linnade külastamine jne)
 2.	täiendada disaini s.t teha kasutajale mugavamaks
-3.      reisimiseks vajalike asjade nimekiri (ehk mida tuleb kaasa võtta).
+3. reisimiseks vajalike asjade nimekiri (ehk mida tuleb kaasa võtta).
 
 Mida saab teha kasutaja?
 

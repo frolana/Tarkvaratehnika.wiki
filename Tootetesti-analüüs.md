@@ -1,3 +1,4 @@
+[Küsimustik](https://docs.google.com/forms/d/e/1FAIpQLScyswIpRqvuY0i9o-cMNpfrId2-8EXq71vi61HCMmcs6aarWQ/viewform?usp=sf_link#responses)
 Viisime läbi küsimustikku (tootetesti), et näha, kas meie pakutud rakendus pakub inimestele huvi. Sellele vastas 30 inimest.
 
 Tulemustest nägime, et 30st 57% vastanutest olid naised ning  43% mehed. Samuti natuke üle poolte vastanutest olid vanuses 18-24, siis tuli 25-40, seejärel 10-17 ning kõige vähem vastasid inimesed vanuses 41-60.

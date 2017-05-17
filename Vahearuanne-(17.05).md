@@ -13,6 +13,6 @@ Uljana: Iteratsioonide plaanide läbirääkimine, vahearuanne koostamine. Disain
 
 Vladislav: Iteratsioonide plaanide läbirääkimine, funktsionaalsuse täiendamine ja vigade parandamine.
 
-Ülevaade:
+### Ülevaade:
 
 Hetkel on projekt loogiliselt ning arusaadavalt organiseeritud vastavalt githubi kehtivatele reeglitele. Vead on parandatud. Rakendus töötab hästi. Töö on lõpetatud.

@@ -41,10 +41,10 @@ UNIT TEST
 
 3.Iteratsioon - rakendus REISIARVUTI võiks omada
 
-1.	reisiplaneerija täiendamine
-2.	struktuuri täiendamine
-3.      demo ettevalmistamine
-4.      vigade parandamine
+1. reisiplaneerija täiendamine
+2. struktuuri täiendamine
+3. demo ettevalmistamine
+4. vigade parandamine
 
 
 

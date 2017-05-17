@@ -30,6 +30,7 @@ Mida saab teha kasutaja?
 Mida tuleb teha rakenduse uuendamiseks?
 1.	Reisiplaan või reisiplaneerija, mida oleks võimalik kuupäevade järgi lisada (erinevad tegevused, nt nädalaplaan, muuseumide külastamine, linnade külastamine jne)
 2.	täiendada disaini s.t teha kasutajale mugavamaks
+3.      reisimiseks vajalike asjade nimekiri (ehk mida tuleb kaasa võtta).
 
 Mida saab teha kasutaja?
 
@@ -40,8 +41,8 @@ UNIT TEST
 
 3.Iteratsioon - rakendus REISIARVUTI võiks omada
 
-1.	reisimiseks vajalike asjade nimekiri (ehk mida tuleb kaasa võtta).
-2.	rakendus saadab kiirteate kasutaja, teatades, et varsti on planeeritud reis (automaatselt).
-3.	sünkroniseerimine reisi- ja lennufirmadega.
+1.	reisiplaneerija täiendamine
+2.	struktuuri täiendamine
+3.      demo ettevalmistamine
 
 

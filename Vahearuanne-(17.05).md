@@ -11,7 +11,7 @@ Anastasia: Iteratsioonide plaanide läbirääkimine. Testide lisamine. Projekti 
 
 Uljana: Iteratsioonide plaanide läbirääkimine, vahearuanne koostamine. Disaini vigade parandamine. Ülevaate tootest wikisse lisamine. Tootetesti analüüsimine.
 
-Vladislav: Iteratsioonide plaanide läbirääkimine, funktsionaalsuse parandamine.
+Vladislav: Iteratsioonide plaanide läbirääkimine, funktsionaalsuse täiendamine ja vigade parandamine.
 
 Ülevaade:
 
